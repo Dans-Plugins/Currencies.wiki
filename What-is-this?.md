@@ -1,0 +1,2 @@
+# What is Currencies?
+Currencies is an add-on plugin for [Medieval Factions](https://github.com/dmccoystephenson/Medieval-Factions) that allows faction owners to create and mint local currencies, which paves the way for the simulation of local economies.
