@@ -1,7 +1,7 @@
 # Currencies Guide
 ### Currencies
 
-Currencies are intended to serve as the medium for players to simulate local economies through. They're tied to the lifespan of factions and can be created, renamed, stored and retired.
+Currencies are intended to serve as the medium through which players can simulate local economies. They're tied to the lifespan of factions and can be created, renamed, stored and retired.
 
 ### Help Command
 
