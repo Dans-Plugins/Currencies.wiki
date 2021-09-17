@@ -5,20 +5,20 @@
 ### Help Command
 (tbd)
 
-### Viewing Info
+### Viewing Currency Info
 (tbd)
 
 ### Viewing the Contents of Your Coinpurse
 (tbd)
 
-### Creating a Currency
+### Creation
 (tbd)
 
-### Minting Currency
+### Minting
 (tbd)
 
-### Renaming Currency
+### Renaming
 (tbd)
 
-### Retiring Currency
+### Retiring
 (tbd)
