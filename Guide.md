@@ -5,20 +5,27 @@
 
 ### Help Command
 
+(tbd)
+
 ![](https://i.imgur.com/MfSG4lK.png)
 
-(tbd)
+
 
 ### Viewing Currency Info
 
+(tbd)
+
 ![](https://i.imgur.com/WEIvgeG.png)
 
-(tbd)
+
 
 ### Viewing the Contents of Your Coinpurse
-![](https://i.imgur.com/WtduiFT.png)
 
 (tbd)
+
+![](https://i.imgur.com/WtduiFT.png)
+
+
 
 ### Creation
 (tbd)
