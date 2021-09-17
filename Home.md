@@ -1,6 +1,6 @@
 # Currencies Wiki
 ## Useful Links For Server Owners and Players
-- [What is Currencies?](https://github.com/dmccoystephenson/Currencies/wiki/What-is-this%3F) (coming soon)
+- [What is Currencies?](https://github.com/dmccoystephenson/Currencies/wiki/What-is-this%3F)
 - [User Guide](https://github.com/dmccoystephenson/Currencies/wiki/Guide) (coming soon)
 - [List of Commands](https://github.com/dmccoystephenson/Currencies/wiki/Commands) (coming soon)
 - [FAQ](https://github.com/dmccoystephenson/Currencies/wiki/FAQ) (coming soon)
