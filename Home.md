@@ -5,7 +5,7 @@
 - [List of Commands](https://github.com/dmccoystephenson/Currencies/wiki/Commands) (coming soon)
 - [FAQ (coming soon)](https://github.com/dmccoystephenson/Currencies/wiki/FAQ) (coming soon)
 - [Major Version Changes](https://github.com/dmccoystephenson/Currencies/wiki/Major-Version-Changes) (coming soon)
-- [Releases](https://github.com/dmccoystephenson/Fiefs/releases)
+- [Releases](https://github.com/dmccoystephenson/Currencies/releases)
 
 ## Project Planning
 - [Notes for Developers](https://github.com/dmccoystephenson/Currencies/wiki/Developer-Notes) (coming soon)
