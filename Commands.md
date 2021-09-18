@@ -1,4 +1,4 @@
-# List of Commands v0.9
+# List of Commands v0.11
 * /c help - View a list of helpful commands.
 * /c info - View information about your currency.
 * /c list - List existing currencies.
@@ -8,4 +8,5 @@
 * /c create - Set up your currency.
 * /c desc - Set the description of your currency.
 * /c mint - Mint currency in exchange for power.
+* /c rename - Rename your currency.
 * /c config - View or set config options.
