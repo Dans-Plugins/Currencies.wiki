@@ -3,7 +3,7 @@
 - [What is Currencies?](https://github.com/dmccoystephenson/Currencies/wiki/What-is-this%3F)
 - [User Guide](https://github.com/dmccoystephenson/Currencies/wiki/Guide)
 - [List of Commands](https://github.com/dmccoystephenson/Currencies/wiki/Commands)
-- [FAQ](https://github.com/dmccoystephenson/Currencies/wiki/FAQ) (coming soon)
+- [FAQ](https://github.com/dmccoystephenson/Currencies/wiki/FAQ)
 - [Major Version Changes](https://github.com/dmccoystephenson/Currencies/wiki/Major-Version-Changes) (coming soon)
 - [Releases](https://github.com/dmccoystephenson/Currencies/releases)
 
