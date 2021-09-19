@@ -1,4 +1,4 @@
-# List of Commands v0.11
+# List of Commands v0.12
 * /c help - View a list of helpful commands.
 * /c info - View information about your currency.
 * /c list - List existing currencies.
