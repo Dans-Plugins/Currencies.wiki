@@ -31,4 +31,6 @@ Faction owners can mint currency by typing /c mint (amount). It should be noted 
 Faction owners can rename their currency by typing /c rename 'newName'. Players can update existing currency items in their possession by clicking when holding the currency item.
 
 ### Retiring
-Faction owners can retire currencies by typing /c retire. This essentially archives the currency and makes it impossible to mint any more. The currency will still be able to be deposited and withdrawn, however. Be sure to rename your currency before retiring it if you want to use the same name!
+Faction owners can retire currencies by typing /c retire. This essentially archives the currency and makes it impossible to mint any more. The currency will still be able to be deposited and withdrawn, however.
+
+Be sure to rename your currency before retiring it if you want to use the same name.
